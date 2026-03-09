@@ -1,0 +1,49 @@
+.burger-nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    background: {
+        color: white;
+    };
+    width: 300px;
+    z-index: 16;
+    padding: 20px;
+    transition: transform 0.3s ease-in-out;
+
+    .btn-container {
+        display: flex;
+        justify-content: flex-end;
+
+        .close-btn {
+            width: 24px;
+            height: 24px;
+            cursor: pointer;
+            border: none;
+            background-color: transparent;
+
+            .icon {
+                width: 100%;
+                height: 100%;
+            }
+        }
+    }
+    
+    ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        
+
+        li {
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+
+            a {
+                font: {
+                    weight: 600;
+                };
+            }
+        }
+    }
+}
